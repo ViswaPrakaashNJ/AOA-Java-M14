@@ -21,8 +21,8 @@ Otherwise, return the maximum of maxSum and wrappedDifference.
 
 ## Program:
 ```
-Developed by: NIKESH KUMAR C
-Register Number:212223040132
+Developed by: VISWA PRAKAASH N J
+Register Number:212223040246
 import java.util.*;
 
 public class SolarEnergyMaximizer {
