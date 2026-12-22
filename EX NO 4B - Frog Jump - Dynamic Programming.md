@@ -21,8 +21,8 @@ The total number of ways to reach the nth step is stored in dp[n] — print this
 
 ## Program:
 ```
-Developed by: NIKESH KUMAR C
-Register Number:212223040132
+Developed by: VISWA PRAKAASH N J
+Register Number:212223040246
 import java.util.Scanner;
 
 public class FrogJump {
